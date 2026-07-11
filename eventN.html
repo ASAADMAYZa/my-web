@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <link rel="stylesheet" href="styleN.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <meta charset="UTF-8">
+    <title>دليل فعاليات الجامعة الافتراضية</title>
+</head>
+<body>
+    <header class="header">
+        <div class="logo">الجامعة الافتراضية السورية svu</div>
+        <div class="site-title">دليل فعاليات الجامعة</div>
+    </header>
+   
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+
+        <div class="container">
+        
+        <a class="navbar-brand" href="#">
+        دليل فعاليات الجامعة
+        </a>
+        
+        
+        <button class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#menu">
+        
+        <span class="navbar-toggler-icon"></span>
+        
+        </button>
+        
+        
+        <div class="collapse navbar-collapse" id="menu">
+        
+        <ul class="navbar-nav ms-auto">
+        
+        <li class="nav-item">
+        <a class="nav-link" href="INDEX.html">
+        الرئيسية
+        </a>
+        </li>
+        
+        
+        <li class="nav-item">
+        <a class="nav-link" href="eventN.html">
+        الفعاليات
+        </a>
+        </li>
+        
+        
+        <li class="nav-item">
+        <a class="nav-link" href="aboutn.html">
+        عن الدليل
+        </a>
+        </li>
+        
+        
+        <li class="nav-item">
+        <a class="nav-link" href="contactn.html">
+        اتصل بنا
+        </a>
+        </li>
+        
+        </ul>
+        
+        </div>
+        
+        </div>
+        
+        </nav>
+        
+    <section class="page-title">
+        <h1>جميع الفعاليات</h1>
+        <p>استعرض أحدث الفعاليات</p>
+    </section>
+    <section class="filter-bar">
+        <input type="text" placeholder="ابحث عن فعالية">
+        <select id="categoryfilter">
+            <option value="all">كل التصنيفات</option>
+            <option value="تقنية">تقنية</option>
+            <option value="ثقافة">ثقافة</option>
+            <option value="موسيقى">موسيقى</option>
+            <option value="رياضة">رياضة</option>
+        </select>
+        <select id="locationfilter">
+            <option value="all">كل المواقع</option>
+            <option value="مختبر الحاسوب">مختبر الحاسوب</option>
+            <option value="المسرح">المسرح</option>
+            <option value="المنتدى">المنتدى</option>
+            <option value="منتدى الرياضة">منتدى الرياضة</option>
+        </select>
+        <input type="date">
+        <button>بحث</button>
+    </section>
+    <section class="events-list2">
+        <!-- الكرت الأول -->
+        <div class="event-card2" data-category="تقنية" data-location="مختبر الحاسوب">
+            <img src="images/2.jpg">
+            <div class="event-info">
+                <h2>ورشة برمجة</h2>
+                <p class="date">23 - 8 -2026</p>
+                <p class="plase">مختبر الحاسوب</p>
+                <p class="category">تقنية</p>
+                <a href="event-detailsn.html" class="details-btn">تفاصيل الفعالية</a>
+                <button class="btn btn-success" data-bs-toggle="modal"data-bs-target="#eventModal" >عرض سريع</button>
+            </div>
+        </div>
+        <!-- الكرت الثاني -->
+        <div class="event-card2" data-category="ثقافة" data-location="المنتدى">
+            <img src="images/1.jpg">
+            <div class="event-info">
+                <h2>ندوة ذكاء صناعي</h2>
+                <p class="date">25 - 8 -2026</p>
+                <p class="plase">المنتدى</p>
+                <p class="category">ثقافة</p>
+                <a href="event-detailsn.html" class="details-btn">تفاصيل الفعالية</a>
+            </div>
+        </div>
+        <!-- الكرت الثالث -->
+        <div class="event-card2" data-category="موسيقى" data-location="المسرح">
+            <img src="images/3.jpg">
+            <div class="event-info">
+                <h2>مهرجان ثقافي</h2>
+                <p class="date">30 - 8 -2026</p>
+                <p class="plase">المسرح</p>
+                <p class="category">ثقافي</p>
+                <a href="event-detailsn.html" class="details-btn">تفاصيل الفعالية</a>
+            </div>
+        </div>
+        <!-- الكرت الرابع -->
+        <div class="event-card2" data-category="رياضة" data-location="منتدى الرياضة">
+            <img src="images/4.jpg">
+            <div class="event-info">
+                <h2>ندوة عن دور الرياضة في الجامعة</h2>
+                <p class="date">1 - 9 -2026</p>
+                <p class="plase">منتدى الرياضة</p>
+                <p class="category">رياضة</p>
+                <a href="event-detailsn.html" class="details-btn">تفاصيل الفعالية</a>
+            </div>
+        </div>
+        <!-- الكرت الخامس -->
+        <div class="event-card2" data-category="ثقافة" data-location="المسرح">
+            <img src="images/5.jpg">
+            <div class="event-info">
+                <h2>لقاء وزير التعليم</h2>
+                <p class="date">30 - 10 -2026</p>
+                <p class="plase">المسرح</p>
+                <p class="category">ثقافة</p>
+                <a href="event-detailsn.html" class="details-btn">تفاصيل الفعالية</a>
+            </div>
+        </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="scriptn.js"></script>
+    
+<footer class="bg-dark text-white mt-5">
+
+    <div class="container">
+    
+    <div class="row">
+    
+    <div class="col-md-4">
+    
+    <h5>دليل الفعاليات</h5>
+    
+    <p>منصة لعرض فعاليات الجامعة الافتراضية السورية.</p>
+    
+    </div>
+    
+    <div class="col-md-4">
+    
+    <h5>روابط سريعة</h5>
+    
+    <ul class="list-unstyled">
+    
+    <li><a href="INDEX.html" class="text-white">الرئيسية</a></li>
+    
+    <li><a href="eventN.html" class="text-white">الفعاليات</a></li>
+    
+    <li><a href="aboutn.html" class="text-white">عن الدليل</a></li>
+    
+    <li><a href="contactn.html" class="text-white">اتصل بنا</a></li>
+    
+    </ul>
+    
+    </div>
+    
+    <div class="col-md-4">
+    
+    <h5>تواصل معنا</h5>
+    
+    <p>svu@svuonline.org</p>
+    
+    <p>+963 xxx xxx xxx</p>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    </footer>
+    <div class="modal fade"
+    id="eventModal">
+    
+    <div class="modal-dialog">
+    
+    <div class="modal-content">
+    
+    <div class="modal-header">
+    
+    <h5 class="modal-title">
+    
+    ورشة البرمجة
+    
+    </h5>
+    
+    <button
+    class="btn-close"
+    data-bs-dismiss="modal">
+    
+    </button>
+    
+    </div>
+    
+    <div class="modal-body">
+    
+    <img
+    src="images/event1.jpg"
+    class="img-fluid">
+    
+    <p>
+    
+    ورشة لتعليم HTML وCSS وJavaScript.
+    
+    </p>
+    
+    <p>
+    
+    📅 15/7/2026
+    
+    </p>
+    
+    <p>
+    
+    📍 دمشق
+    
+    </p>
+    
+    </div>
+    
+    <div class="modal-footer">
+    
+    <button
+    class="btn btn-secondary"
+    data-bs-dismiss="modal">
+    
+    إغلاق
+    
+    </button>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    
+    </body>
+</html>
